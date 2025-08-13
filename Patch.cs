@@ -15,7 +15,7 @@ public static class Patch
     }
 
     var w = __instance;
-    var format = "{WithSeed} ({Original}) / {Max}";
+    var format = Settings.Format;
 
     func = delegate
     {

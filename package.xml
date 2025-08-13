@@ -7,5 +7,57 @@
   <version>0.23.173</version>
   <tags>QoL</tags>
   <description>
+(English is below Japanese)
+
+種が消費する肥沃度込みの肥沃度を可視化するModです。
+
+情報バーウィジェットの肥沃度表示を、種が消費する肥沃度を加味した情報で置き換えます。
+Elinでデフォルトで表示される肥沃度は、まだ発芽していない種の肥沃度を含んでいません。
+このModを導入すると発芽していない種の肥沃度も含んだ肥沃度が可視化されるため、肥沃度の管理が容易になります。
+
+なおこのModはウィジェットの表示のみを変更するもので、肥沃度の計算や挙動には影響を与えません。
+
+[h2]設定[/h2]
+
+設定ファイルは[code]SteamLibrary\steamapps\common\Elin\BepInEx\config\me.pocke.fertility-visualizer.cfg[/code]にあります。
+このModをsubscribeしてからElinを一度起動するとこのファイルが生成されます。
+
+[h3]format[/h3]
+
+ウィジェットに表示する肥沃度のフォーマットを設定します。
+デフォルトは[code]{WithSeed} ({Original}) / {Max}[/code]です。
+
+フォーマットでは以下の変数が使用できます。
+
+[list]
+  [*] [code]{WithSeed}[/code] - 発芽していない種を含む肥沃度
+  [*] [code]{Original}[/code] - 発芽していない種を含まない、もともと表示されていた肥沃度
+  [*] [code]{Max}[/code] - 最大肥沃度
+[/list]
+
+[hr][/hr]
+
+This mod visualizes the fertility value including the fertility consumed by seeds.
+
+It replaces the fertility display in the Info Bar widget with information that takes into account the fertility consumed by seeds. By default in Elin, the displayed fertility does not include the fertility of seeds that have not yet sprouted. With this mod, you can see the fertility including unsprouted seeds, making fertility management easier.
+
+Note: This mod only changes the display of the widget and does not affect the calculation or behavior of fertility itself.
+
+[h2]Settings[/h2]
+
+The configuration file is located at [code]SteamLibrary\steamapps\common\Elin\BepInEx\config\me.pocke.fertility-visualizer.cfg[/code]. This file will be generated after you subscribe to this mod and launch Elin once.
+
+[h3]format[/h3]
+
+You can set the format of the fertility value displayed in the widget. The default is [code]{WithSeed} ({Original}) / {Max}[/code].
+
+The following variables can be used in the format:
+
+[list]
+  [*] [code]{WithSeed}[/code] - Fertility including unsprouted seeds
+  [*] [code]{Original}[/code] - The original fertility value, not including unsprouted seeds
+  [*] [code]{Max}[/code] - Maximum fertility
+[/list]
+
   </description>
 </Meta>

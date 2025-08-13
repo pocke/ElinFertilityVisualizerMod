@@ -22,6 +22,9 @@ internal class FertilityVisualizer : BaseUnityPlugin
   public void Awake()
   {
     Instance = this;
+
+    Settings.format = Config.Bind("Settings", "format", "{WithSeed} ({Original}) / {Max}", "The format for displaying fertility data");
+
     new Harmony(ModInfo.Guid).PatchAll();
   }
 
